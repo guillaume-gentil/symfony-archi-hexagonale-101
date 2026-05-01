@@ -21,11 +21,16 @@ services:
         resource: "../src/Domain/"
         exclude:
             - "../src/Domain/Entity/"
+            - '../src/Domain/Enum/'
+            - '../src/Domain/Exception/'
+            - '../src/Domain/ValueObject/'
 
     Infrastructure\:
         resource: "../src/Infrastructure/"
         exclude:
             - "../src/Infrastructure/Symfony/Kernel.php"
+            - '../src/Infrastructure/Symfony/Form
+            - '../src/Infrastructure/Doctrine/Entity
 
     Infrastructure\Symfony\Controller\:
         resource: "../src/Infrastructure/Symfony/Controller/"
